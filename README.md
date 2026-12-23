@@ -30,3 +30,9 @@
 | ភាគ | ឈ្មោះ | ក្របមុខ | ក្របសម្រាប់រោងពុម្ព |
 |:-:|---|:-:|:-:|
 | ១ | [សីលក្ខន្ធវគ្គ](digha-lessons/Digha_Lessons_Vol_1_Silakkhandha.pdf) | [មើល](digha-lessons/Digha_Lessons_Vol_1_Silakkhandha_Front_Cover.pdf) | [មើល](digha-lessons/Digha_Lessons_Vol_1_Silakkhandha_Print_Cover.pdf) |
+
+## មេរៀនពីមជ្ឈិមនិកាយ ក្នុងជីវិតប្រចាំថ្ងៃ
+
+| ភាគ | ឈ្មោះ | ក្របមុខ | ក្របសម្រាប់រោងពុម្ព |
+|:-:|---|:-:|:-:|
+| ១ | [មូលបរិយាយវគ្គ](majjhima-lessons/Majjhima_Lessons_Vol_1_Mulapariyaya.pdf) | [មើល](majjhima-lessons/Majjhima_Lessons_Vol_1_Mulapariyaya_Front_Cover.pdf) | [មើល](majjhima-lessons/Majjhima_Lessons_Vol_1_Mulapariyaya_Print_Cover.pdf) |
