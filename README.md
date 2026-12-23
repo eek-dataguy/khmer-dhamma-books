@@ -1,10 +1,32 @@
-# khmer-dhamma-books
+# សៀវភៅធម៌
 
-សៀវភៅធម៌ជាភាសាខ្មែរ ៖ រឿងជីវិតប្រចាំថ្ងៃ ដែលយើងតែងឡើង ដើម្បីបង្រៀនធម៌ ផ្អែកលើ និងដកស្រង់ពី «ព្រះត្រៃបិដកប្រែរួមនឹងព្រះអដ្ឋកថា ច្បាប់មហាពោធិ»។
+សៀវភៅទាំងនេះ បង្រៀនធម៌តាមរឿងក្នុងជីវិតប្រចាំថ្ងៃ ។ ពាក្យក្នុងគម្ពីរ ដកស្រង់ពីព្រះត្រៃបិដកប្រែរួមនឹងព្រះអដ្ឋកថា ច្បាប់មហាពោធិ ។ ចំណែករឿងក្នុងជីវិតប្រចាំថ្ងៃ ជារឿងតែងឡើងសម្រាប់ជាឧទាហរណ៍ ។
 
-Khmer Dhamma books: our own daily-life stories that teach the Dhamma, based on and quoting the 82-volume Tipiṭaka (ច្បាប់មហាពោធិ). Finished books in PDF.
+ចុចលើឈ្មោះសៀវភៅ ដើម្បីបើកអាន ឬទាញយក ។
 
-| Folder | Book |
-|---|---|
-| `abhidhamma-daily-life/` | «សិក្សាព្រះអភិធម្មតាមលំនាំជីវិតប្រចាំថ្ងៃ»: daily-life stories that teach the Abhidhamma, 16 volumes (B5). Each volume has 3 files: the book with covers, the print cover (spread) and the front cover. |
-| `digha-lessons/` | «មេរៀនពីទីឃនិកាយ ក្នុងជីវិតប្រចាំថ្ងៃ»: lessons from the suttas of the Dīgha Nikāya and their commentary, one book per vagga (B5). Book 1: Silakkhandha-vagga, 13 suttas, 389 lessons. |
+## សិក្សាព្រះអភិធម្មតាមលំនាំជីវិតប្រចាំថ្ងៃ
+
+| ភាគ | ឈ្មោះ | ក្របមុខ | ក្របសម្រាប់រោងពុម្ព |
+|:-:|---|:-:|:-:|
+| ១ | [ចិត្តសង្គហវិភាគ](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_01_Citta.pdf) | [មើល](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_01_Citta_Front_Cover.pdf) | [មើល](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_01_Citta_Print_Cover.pdf) |
+| ២ | [ចេតសិកសង្គហវិភាគ](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_02_Cetasika.pdf) | [មើល](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_02_Cetasika_Front_Cover.pdf) | [មើល](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_02_Cetasika_Print_Cover.pdf) |
+| ៣ | [បកិណ្ណកសង្គហវិភាគ](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_03_Pakinnaka.pdf) | [មើល](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_03_Pakinnaka_Front_Cover.pdf) | [មើល](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_03_Pakinnaka_Print_Cover.pdf) |
+| ៤ | [វីថិសង្គហវិភាគ](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_04_Vithi.pdf) | [មើល](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_04_Vithi_Front_Cover.pdf) | [មើល](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_04_Vithi_Print_Cover.pdf) |
+| ៥ | [វីថិមុត្តសង្គហវិភាគ](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_05_Vithimutta.pdf) | [មើល](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_05_Vithimutta_Front_Cover.pdf) | [មើល](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_05_Vithimutta_Print_Cover.pdf) |
+| ៦ | [រូបសង្គហវិភាគ](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_06_Rupa.pdf) | [មើល](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_06_Rupa_Front_Cover.pdf) | [មើល](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_06_Rupa_Print_Cover.pdf) |
+| ៧ | [សមុច្ចយសង្គហវិភាគ](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_07_Samuccaya.pdf) | [មើល](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_07_Samuccaya_Front_Cover.pdf) | [មើល](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_07_Samuccaya_Print_Cover.pdf) |
+| ៨ | [បច្ចយសង្គហវិភាគ](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_08_Paccaya.pdf) | [មើល](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_08_Paccaya_Front_Cover.pdf) | [មើល](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_08_Paccaya_Print_Cover.pdf) |
+| ៩ | [កម្មដ្ឋានសង្គហវិភាគ](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_09_Kammatthana.pdf) | [មើល](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_09_Kammatthana_Front_Cover.pdf) | [មើល](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_09_Kammatthana_Print_Cover.pdf) |
+| ១០ | [ធម្មសង្គណី](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_10_Dhammasangani.pdf) | [មើល](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_10_Dhammasangani_Front_Cover.pdf) | [មើល](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_10_Dhammasangani_Print_Cover.pdf) |
+| ១១ | [វិភង្គ](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_11_Vibhanga.pdf) | [មើល](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_11_Vibhanga_Front_Cover.pdf) | [មើល](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_11_Vibhanga_Print_Cover.pdf) |
+| ១២ | [ធាតុកថា](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_12_Dhatukatha.pdf) | [មើល](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_12_Dhatukatha_Front_Cover.pdf) | [មើល](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_12_Dhatukatha_Print_Cover.pdf) |
+| ១៣ | [បុគ្គលបញ្ញត្តិ](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_13_Puggalapannatti.pdf) | [មើល](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_13_Puggalapannatti_Front_Cover.pdf) | [មើល](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_13_Puggalapannatti_Print_Cover.pdf) |
+| ១៤ | [កថាវត្ថុ](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_14_Kathavatthu.pdf) | [មើល](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_14_Kathavatthu_Front_Cover.pdf) | [មើល](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_14_Kathavatthu_Print_Cover.pdf) |
+| ១៥ | [យមក](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_15_Yamaka.pdf) | [មើល](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_15_Yamaka_Front_Cover.pdf) | [មើល](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_15_Yamaka_Print_Cover.pdf) |
+| ១៦ | [បដ្ឋាន](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_16_Patthana.pdf) | [មើល](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_16_Patthana_Front_Cover.pdf) | [មើល](abhidhamma-daily-life/Abhidhamma_Daily_Life_Vol_16_Patthana_Print_Cover.pdf) |
+
+## មេរៀនពីទីឃនិកាយ ក្នុងជីវិតប្រចាំថ្ងៃ
+
+| ភាគ | ឈ្មោះ | ក្របមុខ | ក្របសម្រាប់រោងពុម្ព |
+|:-:|---|:-:|:-:|
+| ១ | [សីលក្ខន្ធវគ្គ](digha-lessons/Digha_Lessons_Vol_1_Silakkhandha.pdf) | [មើល](digha-lessons/Digha_Lessons_Vol_1_Silakkhandha_Front_Cover.pdf) | [មើល](digha-lessons/Digha_Lessons_Vol_1_Silakkhandha_Print_Cover.pdf) |
