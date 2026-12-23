@@ -7,3 +7,4 @@ Khmer Dhamma books: our own daily-life stories that teach the Dhamma, based on a
 | Folder | Book |
 |---|---|
 | `abhidhamma-daily-life/` | «សិក្សាព្រះអភិធម្មតាមលំនាំជីវិតប្រចាំថ្ងៃ»: daily-life stories that teach the Abhidhamma, 16 volumes (B5). Each volume has 3 files: the book with covers, the print cover (spread) and the front cover. |
+| `digha-lessons/` | «មេរៀនពីទីឃនិកាយ ក្នុងជីវិតប្រចាំថ្ងៃ»: lessons from the suttas of the Dīgha Nikāya and their commentary, one book per vagga (B5). Book 1: Silakkhandha-vagga, 13 suttas, 389 lessons. |
