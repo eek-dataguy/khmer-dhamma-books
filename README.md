@@ -39,3 +39,12 @@
 |:-:|---|:-:|:-:|
 | ១ | [មូលបរិយាយវគ្គ](majjhima-lessons/Majjhima_Lessons_Vol_1_Mulapariyaya.pdf) | [មើល](majjhima-lessons/Majjhima_Lessons_Vol_1_Mulapariyaya_Front_Cover.pdf) | [មើល](majjhima-lessons/Majjhima_Lessons_Vol_1_Mulapariyaya_Print_Cover.pdf) |
 | ២ | [សីហនាទវគ្គ](majjhima-lessons/Majjhima_Lessons_Vol_2_Sihanada.pdf) | [មើល](majjhima-lessons/Majjhima_Lessons_Vol_2_Sihanada_Front_Cover.pdf) | [មើល](majjhima-lessons/Majjhima_Lessons_Vol_2_Sihanada_Print_Cover.pdf) |
+
+## សៀវភៅតាមប្រធានបទ
+
+សៀវភៅទាំងនេះ ដាក់ពាក្យក្នុងគម្ពីរមុន ហើយទើបពន្យល់ ។ ក្របមុខ និងក្របក្រោយ មានក្នុងសៀវភៅស្រាប់ ។
+
+| ឈ្មោះ | អំពីអ្វី |
+|---|---|
+| [វិបស្សនាយានិក](dhamma-topics/Vipassana_Yanika.pdf) | ការបដិបត្តិរបស់អ្នកមានវិបស្សនាជាយាន |
+| [អនុបុព្វីកថា](dhamma-topics/Anupubbikatha.pdf) | ទេសនាតាមលំដាប់ ពីទាន ដល់អរិយសច្ច ៤ |
