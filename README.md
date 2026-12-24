@@ -48,3 +48,4 @@
 |---|---|
 | [វិបស្សនាយានិក](dhamma-topics/Vipassana_Yanika.pdf) | ការបដិបត្តិរបស់អ្នកមានវិបស្សនាជាយាន |
 | [អនុបុព្វីកថា](dhamma-topics/Anupubbikatha.pdf) | ទេសនាតាមលំដាប់ ពីទាន ដល់អរិយសច្ច ៤ |
+| [ញាណកថា](dhamma-topics/Nanakatha.pdf) | ពន្យល់ញាណទាំង ៧៣ តាមលំដាប់ |
