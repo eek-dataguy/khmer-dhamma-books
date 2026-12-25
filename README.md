@@ -50,3 +50,5 @@
 | [អនុបុព្វីកថា](dhamma-topics/Anupubbikatha.pdf) | ទេសនាតាមលំដាប់ ពីទាន ដល់អរិយសច្ច ៤ |
 | [ញាណកថា](dhamma-topics/Nanakatha.pdf) | ពន្យល់ញាណទាំង ៧៣ តាមលំដាប់ |
 | [ញាណចរិយាកថា](dhamma-topics/Nanacariyakatha.pdf) | ពន្យល់ញាណចរិយា ១៦ |
+| [រូបរសកថា](dhamma-topics/Ruparasakatha.pdf) | ពន្យល់ផ្លូវដោះចិត្តចាករូប និងរស |
+| [វិសុទ្ធិកថា](dhamma-topics/Visuddhikatha.pdf) | ពន្យល់វិសុទ្ធិ ៧ តាមលំដាប់ |
