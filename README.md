@@ -39,6 +39,7 @@
 |:-:|---|:-:|:-:|
 | ១ | [មូលបរិយាយវគ្គ](majjhima-lessons/Majjhima_Lessons_Vol_1_Mulapariyaya.pdf) | [មើល](majjhima-lessons/Majjhima_Lessons_Vol_1_Mulapariyaya_Front_Cover.pdf) | [មើល](majjhima-lessons/Majjhima_Lessons_Vol_1_Mulapariyaya_Print_Cover.pdf) |
 | ២ | [សីហនាទវគ្គ](majjhima-lessons/Majjhima_Lessons_Vol_2_Sihanada.pdf) | [មើល](majjhima-lessons/Majjhima_Lessons_Vol_2_Sihanada_Front_Cover.pdf) | [មើល](majjhima-lessons/Majjhima_Lessons_Vol_2_Sihanada_Print_Cover.pdf) |
+| ៣ | [ឱបម្មវគ្គ](majjhima-lessons/Majjhima_Lessons_Vol_3_Opamma.pdf) | [មើល](majjhima-lessons/Majjhima_Lessons_Vol_3_Opamma_Front_Cover.pdf) | [មើល](majjhima-lessons/Majjhima_Lessons_Vol_3_Opamma_Print_Cover.pdf) |
 
 ## សៀវភៅតាមប្រធានបទ
 
