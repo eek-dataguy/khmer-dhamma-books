@@ -54,4 +54,5 @@
 | [រូបរសកថា](dhamma-topics/Ruparasakatha.pdf) | ពន្យល់ផ្លូវដោះចិត្តចាករូប និងរស |
 | [វិសុទ្ធិកថា](dhamma-topics/Visuddhikatha.pdf) | ពន្យល់វិសុទ្ធិ ៧ តាមលំដាប់ |
 | [គិហិបដិបត្តិ](dhamma-topics/Gihipatipatti.pdf) | ធម៌ និងការបដិបត្តិសម្រាប់គ្រហស្ថ |
+| [កម្មកថា](dhamma-topics/Kammakatha.pdf) | ពន្យល់កម្ម ៖ ហេតុ ផល និងការអស់កម្ម តាមព្រះត្រៃបិដក អដ្ឋកថា និងដីកា |
 | [ទានកថា](dhamma-topics/Danakatha.pdf) | ពន្យល់ទានដោយពិស្តារ តាមព្រះត្រៃបិដក អដ្ឋកថា និងដីកា |
