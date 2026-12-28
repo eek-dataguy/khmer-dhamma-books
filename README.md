@@ -46,15 +46,32 @@
 
 សៀវភៅទាំងនេះ ដាក់ពាក្យក្នុងគម្ពីរមុន ហើយទើបពន្យល់ ។ ក្របមុខ និងក្របក្រោយ មានក្នុងសៀវភៅស្រាប់ ។
 
+### ធម៌សម្រាប់គ្រហស្ថ
+
+| ល.រ | ឈ្មោះ | ក្របមុខ | ក្របសម្រាប់រោងពុម្ព |
+|:-:|---|:-:|:-:|
+| ១ | [គិហិបដិបត្តិ](dhamma-topics/Gihipatipatti.pdf) | [មើល](dhamma-topics/Gihipatipatti_Front_Cover.pdf) | [មើល](dhamma-topics/Gihipatipatti_Print_Cover.pdf) |
+| ២ | [អនុបុព្វីកថា](dhamma-topics/Anupubbikatha.pdf) | [មើល](dhamma-topics/Anupubbikatha_Front_Cover.pdf) | [មើល](dhamma-topics/Anupubbikatha_Print_Cover.pdf) |
+| ៣ | [ទានកថា](dhamma-topics/Danakatha.pdf) | [មើល](dhamma-topics/Danakatha_Front_Cover.pdf) | [មើល](dhamma-topics/Danakatha_Print_Cover.pdf) |
+
+### កម្ម និងផលនៃកម្ម
+
+| ល.រ | ឈ្មោះ | ក្របមុខ | ក្របសម្រាប់រោងពុម្ព |
+|:-:|---|:-:|:-:|
+| ១ | [កម្មកថា](dhamma-topics/Kammakatha.pdf) | [មើល](dhamma-topics/Kammakatha_Front_Cover.pdf) | [មើល](dhamma-topics/Kammakatha_Print_Cover.pdf) |
+| ២ | [អបាយភូមិកថា](dhamma-topics/Apayabhumikatha.pdf) | [មើល](dhamma-topics/Apayabhumikatha_Front_Cover.pdf) | [មើល](dhamma-topics/Apayabhumikatha_Print_Cover.pdf) |
+
+### វិបស្សនា និងវិសុទ្ធិ
+
 | ល.រ | ឈ្មោះ | ក្របមុខ | ក្របសម្រាប់រោងពុម្ព |
 |:-:|---|:-:|:-:|
 | ១ | [វិបស្សនាយានិក](dhamma-topics/Vipassana_Yanika.pdf) | [មើល](dhamma-topics/Vipassana_Yanika_Front_Cover.pdf) | [មើល](dhamma-topics/Vipassana_Yanika_Print_Cover.pdf) |
-| ២ | [អនុបុព្វីកថា](dhamma-topics/Anupubbikatha.pdf) | [មើល](dhamma-topics/Anupubbikatha_Front_Cover.pdf) | [មើល](dhamma-topics/Anupubbikatha_Print_Cover.pdf) |
-| ៣ | [ញាណកថា](dhamma-topics/Nanakatha.pdf) | [មើល](dhamma-topics/Nanakatha_Front_Cover.pdf) | [មើល](dhamma-topics/Nanakatha_Print_Cover.pdf) |
-| ៤ | [ញាណចរិយាកថា](dhamma-topics/Nanacariyakatha.pdf) | [មើល](dhamma-topics/Nanacariyakatha_Front_Cover.pdf) | [មើល](dhamma-topics/Nanacariyakatha_Print_Cover.pdf) |
-| ៥ | [រូបរសកថា](dhamma-topics/Ruparasakatha.pdf) | [មើល](dhamma-topics/Ruparasakatha_Front_Cover.pdf) | [មើល](dhamma-topics/Ruparasakatha_Print_Cover.pdf) |
-| ៦ | [វិសុទ្ធិកថា](dhamma-topics/Visuddhikatha.pdf) | [មើល](dhamma-topics/Visuddhikatha_Front_Cover.pdf) | [មើល](dhamma-topics/Visuddhikatha_Print_Cover.pdf) |
-| ៧ | [គិហិបដិបត្តិ](dhamma-topics/Gihipatipatti.pdf) | [មើល](dhamma-topics/Gihipatipatti_Front_Cover.pdf) | [មើល](dhamma-topics/Gihipatipatti_Print_Cover.pdf) |
-| ៨ | [កម្មកថា](dhamma-topics/Kammakatha.pdf) | [មើល](dhamma-topics/Kammakatha_Front_Cover.pdf) | [មើល](dhamma-topics/Kammakatha_Print_Cover.pdf) |
-| ៩ | [ទានកថា](dhamma-topics/Danakatha.pdf) | [មើល](dhamma-topics/Danakatha_Front_Cover.pdf) | [មើល](dhamma-topics/Danakatha_Print_Cover.pdf) |
-| ១០ | [អបាយភូមិកថា](dhamma-topics/Apayabhumikatha.pdf) | [មើល](dhamma-topics/Apayabhumikatha_Front_Cover.pdf) | [មើល](dhamma-topics/Apayabhumikatha_Print_Cover.pdf) |
+| ២ | [វិសុទ្ធិកថា](dhamma-topics/Visuddhikatha.pdf) | [មើល](dhamma-topics/Visuddhikatha_Front_Cover.pdf) | [មើល](dhamma-topics/Visuddhikatha_Print_Cover.pdf) |
+| ៣ | [រូបរសកថា](dhamma-topics/Ruparasakatha.pdf) | [មើល](dhamma-topics/Ruparasakatha_Front_Cover.pdf) | [មើល](dhamma-topics/Ruparasakatha_Print_Cover.pdf) |
+
+### ញាណ
+
+| ល.រ | ឈ្មោះ | ក្របមុខ | ក្របសម្រាប់រោងពុម្ព |
+|:-:|---|:-:|:-:|
+| ១ | [ញាណកថា](dhamma-topics/Nanakatha.pdf) | [មើល](dhamma-topics/Nanakatha_Front_Cover.pdf) | [មើល](dhamma-topics/Nanakatha_Print_Cover.pdf) |
+| ២ | [ញាណចរិយាកថា](dhamma-topics/Nanacariyakatha.pdf) | [មើល](dhamma-topics/Nanacariyakatha_Front_Cover.pdf) | [មើល](dhamma-topics/Nanacariyakatha_Print_Cover.pdf) |
