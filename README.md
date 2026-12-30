@@ -53,6 +53,7 @@
 | ១ | [គិហិបដិបត្តិ](dhamma-topics/Gihipatipatti.pdf) | [មើល](dhamma-topics/Gihipatipatti_Front_Cover.pdf) | [មើល](dhamma-topics/Gihipatipatti_Print_Cover.pdf) |
 | ២ | [អនុបុព្វីកថា](dhamma-topics/Anupubbikatha.pdf) | [មើល](dhamma-topics/Anupubbikatha_Front_Cover.pdf) | [មើល](dhamma-topics/Anupubbikatha_Print_Cover.pdf) |
 | ៣ | [ទានកថា](dhamma-topics/Danakatha.pdf) | [មើល](dhamma-topics/Danakatha_Front_Cover.pdf) | [មើល](dhamma-topics/Danakatha_Print_Cover.pdf) |
+| ៤ | [សីលកថា](dhamma-topics/Silakatha.pdf) | [មើល](dhamma-topics/Silakatha_Front_Cover.pdf) | [មើល](dhamma-topics/Silakatha_Print_Cover.pdf) |
 
 ### កម្ម និងផលនៃកម្ម
 
