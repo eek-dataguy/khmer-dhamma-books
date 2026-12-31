@@ -54,6 +54,7 @@
 | ២ | [អនុបុព្វីកថា](dhamma-topics/Anupubbikatha.pdf) | [មើល](dhamma-topics/Anupubbikatha_Front_Cover.pdf) | [មើល](dhamma-topics/Anupubbikatha_Print_Cover.pdf) |
 | ៣ | [ទានកថា](dhamma-topics/Danakatha.pdf) | [មើល](dhamma-topics/Danakatha_Front_Cover.pdf) | [មើល](dhamma-topics/Danakatha_Print_Cover.pdf) |
 | ៤ | [សីលកថា](dhamma-topics/Silakatha.pdf) | [មើល](dhamma-topics/Silakatha_Front_Cover.pdf) | [មើល](dhamma-topics/Silakatha_Print_Cover.pdf) |
+| ៥ | [កាមាទីនវកថា](dhamma-topics/Kamadinavakatha.pdf) | [មើល](dhamma-topics/Kamadinavakatha_Front_Cover.pdf) | [មើល](dhamma-topics/Kamadinavakatha_Print_Cover.pdf) |
 
 ### កម្ម និងផលនៃកម្ម
 
