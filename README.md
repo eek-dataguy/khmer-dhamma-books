@@ -61,6 +61,7 @@
 |:-:|---|:-:|:-:|
 | ១ | [កម្មកថា](dhamma-topics/Kammakatha.pdf) | [មើល](dhamma-topics/Kammakatha_Front_Cover.pdf) | [មើល](dhamma-topics/Kammakatha_Print_Cover.pdf) |
 | ២ | [អបាយភូមិកថា](dhamma-topics/Apayabhumikatha.pdf) | [មើល](dhamma-topics/Apayabhumikatha_Front_Cover.pdf) | [មើល](dhamma-topics/Apayabhumikatha_Print_Cover.pdf) |
+| ៣ | [សគ្គកថា](dhamma-topics/Saggakatha.pdf) | [មើល](dhamma-topics/Saggakatha_Front_Cover.pdf) | [មើល](dhamma-topics/Saggakatha_Print_Cover.pdf) |
 
 ### វិបស្សនា និងវិសុទ្ធិ
 
